@@ -2,5 +2,5 @@ Name: Oyeyemi Victor
 Matric Number: 23CG034150
 Machine Learning Algorithm Used: Random Forest Classifier
 Model persistence method used: Joblib
-Live URL of the hosted application: https://winecultivar.streamlit.app
-GitHub repository link: https://github.com/viictur/WineCultivar_Project_VICTOR_23CG034150
+Live URL of the hosted application: https://m7jghrchwsycydr2r9pbpq.streamlit.app
+GitHub repository link: https://github.com/viictur/Titanic_Project_VICTOR_23CG034150
